@@ -21,7 +21,7 @@
     "test": "web-test-runner \"src/**/*.test.js\""
   },
   "dependencies": {
-    "svelte": "^3.37.0"
+    "svelte": "^4.2.19"
   },
   "devDependencies": {
     "@snowpack/plugin-dotenv": "^2.1.0",
